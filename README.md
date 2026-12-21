@@ -3,7 +3,7 @@
 [![CI](https://github.com/KanadeK/keybind-doctor/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/keybind-doctor/actions/workflows/ci.yml)
 [![Pages](https://github.com/KanadeK/keybind-doctor/actions/workflows/pages.yml/badge.svg)](https://kanadek.github.io/keybind-doctor/)
 [![Release](https://img.shields.io/github/v/release/KanadeK/keybind-doctor)](https://github.com/KanadeK/keybind-doctor/releases)
-[![License: MIT](https://img.shields.io/badge/license-MIT-f36b36.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 Cross-application shortcut conflict analysis with scope-aware, minimum-change
 repair planning.
